@@ -36,7 +36,7 @@ v_arrow = ax.quiver(0, 0, 0, 0, color='green',
                     width=0.007, headwidth=4, headlength=5, zorder=11)
 
 def get_numbers(line_str):
-    nums = re.findall(r"[-+]?\d*\.\d+|\d+", line_str)
+    nums = re.findall(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?", line_str)
     if len(nums) >= 5:
         return {
             'vx': float(nums[1]),
